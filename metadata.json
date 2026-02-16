@@ -1,0 +1,5 @@
+{
+  "name": "Optics Lab: Reflection Simulator",
+  "description": "An interactive physics simulator demonstrating the Law of Reflection, featuring incident and reflected rays, normal lines, and diffuse vs. specular surfaces.",
+  "requestFramePermissions": []
+}
